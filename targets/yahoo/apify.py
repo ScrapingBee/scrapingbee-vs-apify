@@ -28,7 +28,7 @@ def build_request(url):
         "json": {
             "query": _query(url, "p"),
 
-            "maxRecords": 5,
+            "maxRecords": 20,
         },
     }
 
