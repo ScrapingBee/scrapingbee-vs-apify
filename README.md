@@ -6,9 +6,9 @@ it at every line in the list.
 
 ```
 targets/zillow/
-  urls.txt          <- the 1000 URLs (one per line)
-  scrapingbee.py    <- premium_proxy=true, country_code=us, render_js=false
-  apify.py          <- maxcopell/zillow-detail-scraper, run synchronously
+  urls.txt          
+  scrapingbee.py   
+  apify.py          
 ```
 
 ## Setup
