@@ -31,7 +31,7 @@ def build_request(url):
             "searchMode": "default",
             "region": "us-en",
             "safeSearch": "OFF",
-            "maxItems": 1,
+            "maxItems": 20,
             "endPage": 1,
             "proxy": {"useApifyProxy": True},
         },
